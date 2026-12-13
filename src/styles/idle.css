@@ -1,0 +1,102 @@
+.idle-bg-style { 
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    /* top: 322px;  */
+    /* left: 400px;  */
+    background-image: url('/images/bg0.png'); /* URL에 이미지를 설정 */
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+.idle-vector {
+    position: absolute;
+    width: 1080px;
+    left: calc(50% - 1080px/2);
+    top: 10.42%;
+    bottom: 33.33%;
+    background: radial-gradient(50% 50% at 50% 50%, rgba(35, 24, 21, 0.6) 9%, rgba(76, 68, 65, 0.15) 65%, rgba(65, 59, 56, 0) 100%);
+    background-blend-mode: multiply;
+    mix-blend-mode: multiply;
+}
+
+.idle-cb-main{
+    position: absolute;
+    width: 342px;
+    height: 198px;
+    left: calc(50% - 342px/2 + 1px);
+    top: 544px;
+}
+
+.ts-animation{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 800px;
+    left: 390px;
+    background-position: 0 0;
+    background: url('/images/ts_animation.png') no-repeat 0 0 / 1800px 300px;
+    background-size: cover;
+    -webkit-animation: backgroundScroll2 1s infinite steps(6);
+    animation: backgroundScroll2 1s infinite steps(6);
+}
+/* 애니메이션 정의 */
+@-webkit-keyframes backgroundScroll2 {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: -1800px 0;
+    }
+}
+
+@keyframes backgroundScroll2 {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: -1800px 0;
+    }
+}
+
+.idle-text{
+    position: absolute;
+    left: calc(50% - 236px/2 - 4px);
+    top: 929px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 43px;
+    letter-spacing: -0.03em;
+
+    color: #FFFFFF;
+}
+
+.idle-title{
+    /* 협력업체 납품 시스템 */
+    position: absolute;
+    width: 319px;
+    height: 35px;
+    left: calc(50% - 319px/2 + 0.5px);
+    top: 1635px;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 35px;
+    text-align: center;
+    letter-spacing: -0.03em;
+
+    color: #846C61;
+}
+
+.idle-logo{
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    left: calc(50% - 400px/2);
+    top: 1670px;
+}

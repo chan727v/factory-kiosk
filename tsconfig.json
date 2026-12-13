@@ -1,0 +1,89 @@
+{
+  "compilerOptions": {
+    // ECMAScript 2020 문법 지원
+    "target": "ES2017",
+    
+    // 사용할 라이브러리 정의
+    "lib": [
+      "dom", 
+      "dom.iterable", 
+      "esnext",
+    ],
+
+    // 암시적 any 허용
+    "noImplicitAny": true,                     
+
+    // JavaScript 파일 컴파일 허용
+    "allowJs": true,
+    
+    // 타입 정의 파일의 타입 체크 스킵 (성능 향상)
+    "skipLibCheck": true,
+    
+    // 엄격한 타입 체크 비활성화
+    "strict": false,
+    
+    // 컴파일된 파일 생성 안 함 (Next.js가 직접 처리)
+    "noEmit": true,
+    
+    // 증분 컴파일 활성화 - tsbuildinfo 파일 생성
+    // 마지막 컴파일 이후 변경된 파일만 다시 컴파일하여 빌드 성능 향상
+    "incremental": true,
+    
+    // ES 모듈 시스템 사용
+    "module": "esnext",
+    
+    // CommonJS와 ES 모듈 간의 상호 운용성 지원
+    "esModuleInterop": true,
+    
+    // 모듈 해석 방식 설정
+    "moduleResolution": "node",
+    
+    // JSON 파일 임포트 허용
+    "resolveJsonModule": true,
+    
+    // 각 파일을 독립적인 모듈로 처리
+    "isolatedModules": true,
+    
+    // JSX 코드 보존 (Next.js가 처리)
+    "jsx": "preserve",
+    
+    // Next.js 플러그인 설정
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    
+    // 모듈 임포트 기준 경로
+    "baseUrl": ".",
+    
+    // 경로 별칭 설정
+    "paths": {
+      "@electron/*": ["./electron/*"],
+      "@/*": ["./src/*"]
+    },
+    
+    // 타입 정의 파일 위치 설정
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types",
+    ],
+    
+    // null과 undefined 타입 체크 활성화
+    "strictNullChecks": false
+  },
+  
+  // 컴파일에 포함할 파일 패턴
+  "include": [
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/types/*.d.ts"
+  ],
+  
+  // 컴파일에서 제외할 폴더
+  "exclude": [
+    "node_modules"
+  ]
+}

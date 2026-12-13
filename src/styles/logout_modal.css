@@ -1,0 +1,150 @@
+.logout-modal-main{
+    z-index: 1;
+}
+
+.logout-frame{
+    position: absolute;
+    left: calc(50% - 800px/2);
+    top: 560px;
+    background: linear-gradient(0deg, #E2E1E1 36.4%, #F1F1F1 96.51%);
+    box-shadow: 0px -20px 50px rgba(0, 0, 0, 0.7);
+    border-radius: 50px;
+}
+
+.logout-text{
+    /* 장시간 사용하지 않아 자동 로그아웃 됩니다. */
+    position: absolute;
+    width: 522px;
+    height: 180px;
+    left: calc(50% - 522px/2);
+    top: 674px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 90px;
+    /* or 150% */
+    text-align: center;
+    letter-spacing: -0.03em;
+    /* c3 */
+    color: #2C2826;
+}
+.count-number{
+    position: absolute;
+    width: 100%;
+    top: 900px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 50px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.logout-btn1{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: calc(50% - 200px/2 - 150px);
+    top: 1010px;
+    background: linear-gradient(135deg, #E2E1E1 35.22%, #F1F1F1 83.8%);
+    box-shadow: -10px -10px 40px #FFFFFF, 10px 10px 40px rgba(35, 24, 21, 0.3);
+    border-radius: 100px;
+    cursor: pointer;
+}
+.logout-btn-icon1{
+    position: absolute;
+    left: 340px;
+    top: 1030px;
+}
+
+.logout-btn-text1{
+    /* 로그아웃 */
+    position: absolute;
+    left: calc(50% - 108px/2 - 151px);
+    top: 1122px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 43px;
+    text-align: center;
+    letter-spacing: -0.03em;
+}
+
+
+.logout-btn2{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: calc(50% - 200px/2 + 150px);
+    top: 1010px;
+    background: linear-gradient(135deg, #E2E1E1 35.22%, #F1F1F1 83.8%);
+    box-shadow: -10px -10px 40px #FFFFFF, 10px 10px 40px rgba(35, 24, 21, 0.3);
+    border-radius: 100px;
+    cursor: pointer;
+}
+.logout-btn-icon2{
+    position: absolute;
+    left: 640px;
+    top: 1030px;
+}
+
+.logout-btn-text2{
+    /* 시간연장 */
+    position: absolute;
+    width: 108px;
+    height: 43px;
+    left: calc(50% - 108px/2 + 149px);
+    top: 1122px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 43px;
+    text-align: center;
+    letter-spacing: -0.03em;
+    color: #3C3632;
+}
+
+.home-cancel-bg{
+    position: absolute;
+    text-align: -webkit-center;
+    width: 200px;
+    height: 200px;
+    left: calc(50% - 200px/2 - 150px);
+    top: 1030px;
+    border-radius: 50%;
+    box-shadow: -10px -10px 40px #FFFFFF, 10px 10px 40px rgba(35, 24, 21, 0.3);
+}
+
+.home-confirm-bg{
+    position: absolute;
+    text-align: -webkit-center;
+    width: 200px;
+    height: 200px;
+    left: calc(50% - 200px/2 + 150px);
+    top: 1030px;
+    border-radius: 50%;
+    box-shadow: -10px -10px 40px #FFFFFF, 10px 10px 40px rgba(35, 24, 21, 0.3);
+}
+
+.home-text{
+    /* 로그아웃 하시겠습니까? */
+    position: absolute;
+    width: 576px;
+    height: 90px;
+    left: calc(50% - 576px/2);
+    top: 750px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 90px;
+    /* identical to box height, or 150% */
+    text-align: center;
+    letter-spacing: -0.03em;
+    /* c3 */
+    color: #2C2826;
+}

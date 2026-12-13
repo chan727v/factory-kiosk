@@ -1,0 +1,26 @@
+
+.back{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    left: 60px;
+    top: 60px;
+    cursor: pointer
+}
+
+.cb-title{
+    position: absolute;
+    width: 264px;
+    height: 40px;
+    left: 408px;
+    top: 90px;
+}
+
+.home{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    left: 930px;
+    top: 60px;
+    cursor: pointer;
+}

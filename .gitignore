@@ -1,0 +1,16 @@
+.idea/
+.next/
+node_modules/
+.env*
+!.env-sample
+package-lock.json
+public/scanner/*
+# 로그 파일 제외
+/logs
+*.log
+*.log.*
+*.tsbuildinfo
+/dist
+release
+.claude/
+CLAUDE.md

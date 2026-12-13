@@ -1,0 +1,5 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="96" y="32" width="36" height="36" rx="6" stroke="#846C61" stroke-width="4"/>
+  <path d="M106 50l7 7 12-14" stroke="#846C61" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="146" y="62" font-family="'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="28" font-weight="700" letter-spacing="2" fill="#846C61">FACTORY KIOSK</text>
+</svg>

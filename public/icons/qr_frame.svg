@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1080 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g clip-path="url(#clip0_1_395)">
+      <path d="M540 1080C838.234 1080 1080 838.234 1080 540C1080 241.766 838.234 0 540 0C241.766 0 0 241.766 0 540C0 838.234 241.766 1080 540 1080Z" fill="url(#paint0_radial_1_395)"/>
+      </g>
+      <defs>
+      <radialGradient id="paint0_radial_1_395" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(540 540) scale(540)">
+      <stop offset="0.1" stop-color="#E50012" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#E50012" stop-opacity="0.25"/>
+      <stop offset="0.9" stop-color="#E50012" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="clip0_1_395">
+      <rect width="1080" height="540" fill="white"/>
+      </clipPath>
+      </defs>
+      </svg>

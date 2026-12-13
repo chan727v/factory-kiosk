@@ -1,0 +1,299 @@
+.pk-bg-style { 
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    /* top: 322px;  */
+    /* left: 400px;  */
+    background-image: url('/images/bg0.png'); /* URL에 이미지를 설정 */
+    background-size: cover;
+    background-position: center;
+    }
+
+.pk-title-rectangle{
+    box-sizing: border-box;
+    position: absolute;
+    width: 900px;
+    height: 350px;
+    left: calc(50% - 900px/2);
+    top: 244px;
+    background: rgba(0, 0, 0, 0.3);
+    /* c2 */
+    border: 1px solid #3C3632;
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+}
+
+.pk-title{
+    /* 입고 미완료 PO 리스트 */
+    position: absolute;
+    width: 211px;
+    height: 120px;
+    left: calc(50% - 211px/2 - 274.5px);
+    top: 309px;
+
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 45px;
+    line-height: 60px;
+    /* or 133% */
+    letter-spacing: -0.03em;
+    color: #FFFFFF;
+}
+
+.pk-title-detail{
+    position: absolute;
+    width: 570px;
+    height: 80px;
+    left: calc(50% - 503px/2 - 128.5px);
+    top: 449px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 23px;
+    line-height: 40px;
+    letter-spacing: -0.03em;
+    color: #846C61;
+}
+
+.pk-box{
+    position: absolute;
+    left: 61.11%;
+    right: 11.11%;
+    top: 14.01%;
+    bottom: 70.36%;
+    opacity: 0.5;
+}
+
+.pk-card-container {
+    position: absolute;
+    display: grid;
+    overflow: auto;
+    height: 1245px;
+    grid-template-columns: repeat(2, 1fr); /* 2열 고정 레이아웃 */
+    gap: 25px;
+    left: 90px;
+    top: 620px;
+    padding-top: 1.5%;
+}
+
+.pk-card-container::-webkit-scrollbar {
+    display: none; /* Chrome, Safari용 스크롤바 숨기기 */
+}
+
+/* 일반 카드 스타일 */
+.pk-card{
+    width: 435px;
+    height: 270px;
+    gap: 0px;
+    background: #ededed;
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* 클릭된 카드 스타일 */
+.clicked-card {
+    background-color: #CCCCCC; /* 투명한 회색 */
+    pointer-events: none; /* 클릭 후 추가 클릭 방지 */
+}
+
+.pk-empty-card{
+    width: 435px;
+    height: 270px;
+    gap: 0px;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+}
+
+.pk-printed{
+    /* check */
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 365px;
+    top: 30px;
+}
+
+.pk-not-print{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 365px;
+    top: 30px;
+}
+
+.pk-number{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    left: calc(50% - 116px/2 - 119.5px);
+    top: 30px;
+    text-align: left;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 900;
+    font-size: 50px;
+    line-height: 50px;
+    letter-spacing: -0.04em;
+    color: #2C2826;
+}
+
+.pk-serial-number{
+    position: absolute;
+    width: 349px;
+    height: 30px;
+    left: calc(50% - 349px/2 - 3px);
+    top: 90px;
+    text-align: left;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.pk-line1 {
+    position: absolute;
+    width: 355px;
+    height: 0px;
+    left: 40px;
+    top: 140px;
+    border: 1px solid #C9BCB1;
+}
+
+.pk-order{
+    /* 발주 */
+    position: absolute;
+    width: 36px;
+    height: 20px;
+    left: calc(50% - 36px/2 - 159.5px);
+    top: 154px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.pk-order-date{
+    position: absolute;
+    width: 28%;
+    height: 20px;
+    left: calc(50% - 96px/2 - 83.5px);
+    top: 154px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #2C2826;
+}
+
+.pk-item{
+    /* 항목 */
+    position: absolute;
+    width: 36px;
+    height: 20px;
+    left: calc(50% - 36px/2 + 15.5px);
+    top: 154px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.pk-item-qty{
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    left: calc(50% - 30px/2 + 58.5px);
+    top: 154px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #2C2826;
+}
+
+.pk-line2 {
+    position: absolute;
+    width: 355px;
+    height: 0px;
+    left: 40px;
+    top: 190px;
+    border: 1px solid #C9BCB1;
+}
+
+.pk-delivery{
+    /* 납기 */
+    position: absolute;
+    width: 36px;
+    height: 20px;
+    left: calc(50% - 36px/2 - 159.5px);
+    top: 204px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.pk-delivery-date{
+    position: absolute;
+    width: 28%;
+    height: 20px;
+    left: calc(50% - 96px/2 - 83.5px);
+    top: 204px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #2C2826;
+}
+
+.pk-quantity{
+    /* 수량 */
+    position: absolute;
+    width: 36px;
+    height: 20px;
+    left: calc(50% - 36px/2 + 15.5px);
+    top: 204px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #846C61;
+}
+
+.pk-amount{
+    position: absolute;
+    width: 100px;
+    height: 20px;
+    left: calc(50% - 59px/2 + 73px);
+    top: 204px;
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    color: #2C2826;
+}

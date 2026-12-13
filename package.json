@@ -1,0 +1,109 @@
+{
+  "name": "factory-kiosk",
+  "version": "1.0.0",
+  "description": "Supplier delivery kiosk (Next.js + Electron)",
+  "main": "./dist/electron/main.js",
+  "scripts": {
+    "dev": "next dev",
+    "start": "next start",
+    "build": "next build",
+    "dev-electron": "concurrently --names \"NEXT,ELECTRON\" --prefix-colors \"blue,green\" \"npm run dev\" \"npm run build-electron && wait-on -v -d 5000 -w 1000 -t 60000 http://localhost:3000 && electron dist/electron/main.js\" --kill-others-on-fail",
+    "build-electron": "tsc --project tsconfig.electron.json",
+    "clean-local": "rimraf dist/release/local",
+    "clean-stage": "rimraf dist/release/stage",
+    "clean-prod": "rimraf dist/release/prod",
+    "deploy-exe": "npm run clean-local && npm run build-electron && electron-builder --win --x64 --publish never --config.directories.output=dist/release/local",
+    "deploy-exe:stage": "npm run clean-stage && npm run build-electron && electron-builder --win --x64 --publish never --config.directories.output=dist/release/stage",
+    "deploy-exe:prod": "npm run clean-prod && npm run build-electron && electron-builder --win --x64 --publish never --config.directories.output=dist/release/prod"
+  },
+  "keywords": [],
+  "author": "chan727v",
+  "license": "ISC",
+  "dependencies": {
+    "@types/cookie": "^0.6.0",
+    "@types/tailwindcss": "^3.0.11",
+    "axios": "1.17.0",
+    "bcrypt": "^5.1.1",
+    "cookie": "^1.0.2",
+    "dotenv": "^16.4.5",
+    "framer-motion": "^11.13.5",
+    "html2canvas": "^1.4.1",
+    "jose": "^5.9.6",
+    "js-cookie": "^3.0.5",
+    "jsonwebtoken": "^9.0.2",
+    "mariadb": "^3.4.0",
+    "moment": "^2.30.1",
+    "mysql2": "^3.11.4",
+    "next": "15.5.19",
+    "next-redux-wrapper": "^8.1.0",
+    "prop-types": "^15.8.1",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "styled-components": "^6.1.13",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/electron": "^1.4.38",
+    "@types/js-cookie": "^3.0.6",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.10.2",
+    "@types/prop-types": "^15.7.14",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "18.3.12",
+    "@types/wait-on": "^5.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "^15.0.4",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "postcss": "^8.4.49",
+    "rimraf": "^6.0.1",
+    "tailwindcss": "^3.4.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.example.factorykiosk",
+    "productName": "factory-kiosk",
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "factory-kiosk"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "factory-kiosk",
+      "artifactName": "factory-kiosk-${version}.${ext}",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "menuCategory": true,
+      "license": "LICENSE",
+      "deleteAppDataOnUninstall": true,
+      "perMachine": true
+    },
+    "extraResources": [
+      {
+        "from": ".env",
+        "to": ".env"
+      }
+    ],
+    "files": [
+      "!dist/release/**"
+    ]
+  }
+}
